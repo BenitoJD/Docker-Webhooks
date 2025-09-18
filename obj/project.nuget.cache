@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "I8knVJsDWR4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Benito\\Desktop\\Docker_webhook\\DockerWebhook\\DockerWebhook.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Benito\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.5\\microsoft.aspnetcore.openapi.9.0.5.nupkg.sha512",
+    "C:\\Users\\Benito\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
